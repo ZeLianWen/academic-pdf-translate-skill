@@ -9,6 +9,13 @@
 
 *A structure-preserving academic PDF translation skill: parses paragraphs, protects formulas and tables, detects text inside figures, and produces a **Chinese Markdown translation**, a **paragraph-by-paragraph bilingual HTML**, and a **vector bilingual PDF**.*
 
+## SkillHub 地址
+
+- 技能主页：<https://skillhub.cn/skills/user_6985246d/8ed24b370bb042fb>
+- 一键安装：`skillhub install @user_6985246d/8ed24b370bb042fb --dir <你的 skills 目录>`
+
+> SkillHub page: <https://skillhub.cn/skills/user_6985246d/8ed24b370bb042fb> · Install: `skillhub install @user_6985246d/8ed24b370bb042fb --dir <your skills dir>`
+
 ## 特性
 
 - **段落聚合**：基于 pdf.js 文本层重建段落，避免把跨行文本拆成碎片。
@@ -76,6 +83,13 @@ Copyright (c) 2026 ZeLianWen
 ## English
 
 A structure-preserving academic PDF translation Agent Skill. It parses English academic PDFs into structured blocks, keeps formulas and tables intact, and generates a Chinese Markdown translation, a side-by-side bilingual HTML, and a vector bilingual PDF.
+
+Available on SkillHub: <https://skillhub.cn/skills/user_6985246d/8ed24b370bb042fb>
+
+```bash
+skillhub install @user_6985246d/8ed24b370bb042fb --dir <your skills dir>
+```
+
 
 ### Features
 
