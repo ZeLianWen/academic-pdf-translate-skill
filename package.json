@@ -4,6 +4,12 @@
   "private": true,
   "type": "module",
   "description": "xiaot-translate 的 Agent 技能版 MVP：结构保持的学术 PDF 翻译（段落聚合 / 公式保护 / 表格识别 / 双语输出）",
+  "license": "MIT",
+  "author": "ZeLianWen",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ZeLianWen/academic-pdf-translate-skill.git"
+  },
   "scripts": {
     "test": "node --test test/heuristics.test.mjs test/render.test.mjs test/render-pdf.test.mjs test/e2e.test.mjs"
   },
