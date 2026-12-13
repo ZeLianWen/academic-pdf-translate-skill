@@ -1,0 +1,19 @@
+{
+  "name": "xiaot-pdf-translate-skill",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "xiaot-translate 的 Agent 技能版 MVP：结构保持的学术 PDF 翻译（段落聚合 / 公式保护 / 表格识别 / 双语输出）",
+  "scripts": {
+    "test": "node --test test/heuristics.test.mjs test/render.test.mjs test/render-pdf.test.mjs test/e2e.test.mjs"
+  },
+  "dependencies": {
+    "@pdf-lib/fontkit": "^1.1.1",
+    "pdf-lib": "^1.17.1",
+    "pdfjs-dist": "^5.4.149"
+  },
+  "devDependencies": {
+    "js-yaml": "^5.5.0",
+    "terser": "^5.51.4"
+  }
+}
